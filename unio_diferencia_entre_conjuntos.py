@@ -1,0 +1,8 @@
+a = {1, 2, 3}
+b = {3, 4, 5}
+
+union = a | b
+diferencia = a - b
+
+print("Union:", union)
+print("Diferencia:", diferencia)
